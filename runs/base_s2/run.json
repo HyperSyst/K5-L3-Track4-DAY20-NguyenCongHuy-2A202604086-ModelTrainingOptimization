@@ -1,0 +1,31 @@
+{
+ "args": {
+  "seed": 2,
+  "epochs": 16,
+  "batch": 64,
+  "device": "cpu",
+  "optimizer": "SGD",
+  "momentum": 0.9,
+  "lr": 0.01,
+  "schedule": "constant",
+  "shift_probability": 0.0
+ },
+ "dataset": {
+  "archive_sha256": "0d7b054fea010270e9b3f06411c654c5e59547732ad626381980baffe0a23fb0",
+  "split_seed": 2020,
+  "development": 3823,
+  "train": 3058,
+  "val": 765,
+  "development_duplicates_removed": 0
+ },
+ "env": {
+  "python": "3.11.0",
+  "torch": "2.13.0+cpu",
+  "numpy": "2.4.6",
+  "sklearn": "1.6.1",
+  "matplotlib": "3.10.1",
+  "torch_threads": 1
+ },
+ "weights_sha256": "58536df1bccf29bb4d1acf59358a6a012fe0632cecda6be3274f7cc876f7304c",
+ "seconds": 0.4415753000012046
+}

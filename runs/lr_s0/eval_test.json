@@ -1,0 +1,12 @@
+{
+ "acc": 0.9493600445186422,
+ "macro_f1": 0.9494090893246764,
+ "loss": 0.15564599633216858,
+ "n": 1797,
+ "correct": 1706,
+ "run": "lr_s0",
+ "split": "test",
+ "epoch": 16,
+ "decision": "argmax",
+ "duplicates_with_development_removed": 0
+}
